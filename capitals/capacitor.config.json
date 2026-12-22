@@ -1,0 +1,13 @@
+{
+  "appId": "com.checkridesbymike.capitals",
+  "appName": "Capitals",
+  "webDir": "www",
+  "ios": {
+    "contentInset": "never",
+    "backgroundColor": "#12293F",
+    "limitsNavigationsToAppBoundDomains": true
+  },
+  "plugins": {
+    "StatusBar": { "style": "DARK", "overlaysWebView": true }
+  }
+}
